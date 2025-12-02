@@ -106,7 +106,7 @@
       "#0f0f12"
     ],
     "HEADER_PRIMARY": [
-      "#8ff0a4"
+      "#ffffff"
     ],
     "HEADER_SECONDARY": [
       "#26a269"
@@ -121,7 +121,7 @@
       "#26a269"
     ],
     "INTERACTIVE_NORMAL": [
-      "#8ff0a4"
+      "#ffffff"
     ],
     "MENTION_BACKGROUND": [
       "rgba(114,0,0,0.1)"
@@ -151,7 +151,7 @@
       "#26a269"
     ],
     "REDESIGN_CHANNEL_NAME_TEXT": [
-      "#8ff0a4"
+      "#ffffff"
     ],
     "REDESIGN_CHAT_INPUT_BACKGROUND": [
       "#121214"
@@ -184,7 +184,7 @@
       "#26a269"
     ],
     "TEXT_NORMAL": [
-      "#8ff0a4"
+      "#ffffff"
     ],
     "TEXT_PRIMARY": [
       "#8ff0a4"
@@ -256,11 +256,11 @@
     "BRAND_630": "#57e389",
     "BRAND_660": "#57e389",
     "BRAND_700": "#57e389",
-    "BRAND_730": "#8ff0a4",
-    "PLUM_1": "#8ff0a4",
+    "BRAND_730": "#ffffff",
+    "PLUM_1": "#ffffff",
     "PLUM_3": "#57e389",
-    "PLUM_4": "#8ff0a4",
-    "PLUM_6": "#8ff0a4",
+    "PLUM_4": "#ffffff",
+    "PLUM_6": "#ffffff",
     "PLUM_9": "#26a269",
     "PLUM_10": "#26a269",
     "PLUM_11": "#26a269",
@@ -276,9 +276,9 @@
     "PLUM_24": "#0f0f10",
     "PLUM_25": "#0f0f10",
     "PRIMARY_100": "#26a269",
-    "PRIMARY_200": "#8ff0a4",
+    "PRIMARY_200": "#ffffff",
     "PRIMARY_300": "#57e389",
-    "PRIMARY_330": "#8ff0a4",
+    "PRIMARY_330": "#ffffff",
     "PRIMARY_360": "#57e389",
     "PRIMARY_400": "#2ec27e",
     "PRIMARY_460": "#121214",
@@ -354,7 +354,7 @@
     "YELLOW_630": "#faa61a",
     "YELLOW_660": "#faa61a",
     "YELLOW_700": "#faa61a",
-    "WHITE_500": "#8ff0a4",
+    "WHITE_500": "#ffffff",
     "WHITE_630": "#26a269",
     "ROLE_DEFAULT": "#26a269"
   },
