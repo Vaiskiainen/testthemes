@@ -1,7 +1,7 @@
 {
-  "name": "Greentheme",
-  "description": "Something",
-  "version": "1",
+  "name": "GreyCord",
+  "description": "Greyscale Discord theme",
+  "version": "3",
   "authors": [
     {
       "name": "Vaiskiainen",
@@ -16,7 +16,7 @@
       "#0f0f10"
     ],
     "BACKGROUND_ACCENT": [
-      "#57e389"
+      "#3d3846"
     ],
     "BACKGROUND_FLOATING": [
       "#0f0f12"
@@ -94,10 +94,10 @@
       "#0f0f12"
     ],
     "CHANNELS_DEFAULT": [
-      "#26a269"
+      "#5e5c64"
     ],
     "CHANNEL_ICON": [
-      "#26a269"
+      "#5e5c64"
     ],
     "CHANNELTEXTAREA_BACKGROUND": [
       "#121214"
@@ -106,28 +106,28 @@
       "#0f0f12"
     ],
     "HEADER_PRIMARY": [
-      "#ffffff"
+      "#deddda"
     ],
     "HEADER_SECONDARY": [
-      "#26a269"
+      "#5e5c64"
     ],
     "INTERACTIVE_ACTIVE": [
-      "#57e389"
+      "#3d3846"
     ],
     "INTERACTIVE_HOVER": [
-      "#2ec27e"
+      "#5e5c64"
     ],
     "INTERACTIVE_MUTED": [
-      "#26a269"
+      "#5e5c64"
     ],
     "INTERACTIVE_NORMAL": [
-      "#ffffff"
+      "#deddda"
     ],
     "MENTION_BACKGROUND": [
       "rgba(114,0,0,0.1)"
     ],
     "MENTION_FOREGROUND": [
-      "#57e389"
+      "#3d3846"
     ],
     "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
       "#101012"
@@ -148,10 +148,10 @@
       "#7f007b"
     ],
     "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
-      "#26a269"
+      "#5e5c64"
     ],
     "REDESIGN_CHANNEL_NAME_TEXT": [
-      "#ffffff"
+      "#deddda"
     ],
     "REDESIGN_CHAT_INPUT_BACKGROUND": [
       "#121214"
@@ -178,19 +178,19 @@
       "#43b58180"
     ],
     "TEXT_LINK": [
-      "#57e389"
+      "#3d3846"
     ],
     "TEXT_MUTED": [
-      "#26a269"
+      "#5e5c64"
     ],
     "TEXT_NORMAL": [
-      "#ffffff"
+      "#deddda"
     ],
     "TEXT_PRIMARY": [
-      "#ffffff"
+      "#e9d9ff"
     ],
     "TEXT_SECONDARY": [
-      "#57e389"
+      "#3d3846"
     ],
     "BG_MOD_FAINT": [
       "#FFFFFF12"
@@ -240,32 +240,32 @@
     "BLUE_660": "#5a76a8",
     "BLUE_700": "#5a76a8",
     "BLACK_500": "#000000b2",
-    "BRAND_200": "#57e389",
-    "BRAND_260": "#57e389",
-    "BRAND_300": "#57e389",
-    "BRAND_330": "#57e389",
-    "BRAND_345": "#57e389",
-    "BRAND_360": "#57e389",
-    "BRAND_400": "#57e389",
-    "BRAND_430": "#57e389",
-    "BRAND_460": "#57e389",
-    "BRAND_500": "#57e389",
-    "BRAND_530": "#57e389",
-    "BRAND_560": "#2ec27e",
-    "BRAND_600": "#57e389",
-    "BRAND_630": "#57e389",
-    "BRAND_660": "#57e389",
-    "BRAND_700": "#57e389",
-    "BRAND_730": "#ffffff",
-    "PLUM_1": "#ffffff",
-    "PLUM_3": "#57e389",
-    "PLUM_4": "#ffffff",
-    "PLUM_6": "#ffffff",
-    "PLUM_9": "#26a269",
-    "PLUM_10": "#26a269",
-    "PLUM_11": "#26a269",
-    "PLUM_13": "#26a269",
-    "PLUM_15": "#57e389",
+    "BRAND_200": "#3d3846",
+    "BRAND_260": "#3d3846",
+    "BRAND_300": "#3d3846",
+    "BRAND_330": "#3d3846",
+    "BRAND_345": "#3d3846",
+    "BRAND_360": "#3d3846",
+    "BRAND_400": "#3d3846",
+    "BRAND_430": "#3d3846",
+    "BRAND_460": "#3d3846",
+    "BRAND_500": "#3d3846",
+    "BRAND_530": "#3d3846",
+    "BRAND_560": "#5e5c64",
+    "BRAND_600": "#3d3846",
+    "BRAND_630": "#3d3846",
+    "BRAND_660": "#3d3846",
+    "BRAND_700": "#3d3846",
+    "BRAND_730": "#deddda",
+    "PLUM_1": "#deddda",
+    "PLUM_3": "#3d3846",
+    "PLUM_4": "#deddda",
+    "PLUM_6": "#deddda",
+    "PLUM_9": "#5e5c64",
+    "PLUM_10": "#5e5c64",
+    "PLUM_11": "#5e5c64",
+    "PLUM_13": "#5e5c64",
+    "PLUM_15": "#3d3846",
     "PLUM_16": "#121214",
     "PLUM_17": "#0f0f10",
     "PLUM_18": "#101012",
@@ -275,21 +275,21 @@
     "PLUM_22": "#121214",
     "PLUM_24": "#0f0f10",
     "PLUM_25": "#0f0f10",
-    "PRIMARY_100": "#26a269",
-    "PRIMARY_200": "#ffffff",
-    "PRIMARY_300": "#57e389",
-    "PRIMARY_330": "#ffffff",
-    "PRIMARY_360": "#57e389",
-    "PRIMARY_400": "#2ec27e",
+    "PRIMARY_100": "#5e5c64",
+    "PRIMARY_200": "#deddda",
+    "PRIMARY_300": "#3d3846",
+    "PRIMARY_330": "#deddda",
+    "PRIMARY_360": "#3d3846",
+    "PRIMARY_400": "#5e5c64",
     "PRIMARY_460": "#121214",
-    "PRIMARY_500": "#57e389",
-    "PRIMARY_530": "#57e389",
+    "PRIMARY_500": "#3d3846",
+    "PRIMARY_530": "#3d3846",
     "PRIMARY_600": "#0f0f10",
     "PRIMARY_630": "#121214",
     "PRIMARY_645": "#101012",
     "PRIMARY_660": "#121214",
     "PRIMARY_700": "#0c0c0e",
-    "PRIMARY_730": "#26a269",
+    "PRIMARY_730": "#5e5c64",
     "PRIMARY_800": "#0f0f12",
     "GREEN_260": "#43b581",
     "GREEN_300": "#43b581",
@@ -306,9 +306,9 @@
     "GREEN_630": "#43b581",
     "GREEN_660": "#43b581",
     "GREEN_700": "#43b581",
-    "GUILD_BOOSTING_PINK": "#57e389",
-    "GUILD_BOOSTING_PURPLE": "#57e389",
-    "GUILD_BOOSTING_PURPLE_FOR_GRADIENTS": "#57e389",
+    "GUILD_BOOSTING_PINK": "#3d3846",
+    "GUILD_BOOSTING_PURPLE": "#3d3846",
+    "GUILD_BOOSTING_PURPLE_FOR_GRADIENTS": "#3d3846",
     "RED_260": "#7f007b",
     "RED_300": "#7f007b",
     "RED_330": "#7f007b",
@@ -354,14 +354,14 @@
     "YELLOW_630": "#faa61a",
     "YELLOW_660": "#faa61a",
     "YELLOW_700": "#faa61a",
-    "WHITE_500": "#ffffff",
-    "WHITE_630": "#26a269",
-    "ROLE_DEFAULT": "#26a269"
+    "WHITE_500": "#deddda",
+    "WHITE_630": "#5e5c64",
+    "ROLE_DEFAULT": "#5e5c64"
   },
   "plus": {
     "version": "0",
-    "iconPack": "rosiecord-plumpy",
-    "mentionLineColor": "#b592e6",
+    "iconPack": "default",
+    "mentionLineColor": "#77767b",
     "customOverlays": true
   },
   "spec": 2
